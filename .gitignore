@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+publish/
+*.user
+.vs/
+
+# FFmpeg binaries: fetched by tools/get-ffmpeg.ps1, not committed
+ffmpeg/*.exe
+
+# Media files (test clips etc.)
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.srt
+Shrek (2001)/
+publish-release/
